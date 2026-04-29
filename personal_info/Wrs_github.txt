@@ -1,0 +1,49 @@
+Wang Ruisi
+Education
+🎓 PhD student @ University of Macau| 
+Supervisor: Prof. Andriy Myachykov(Prof. Andriy MYACHYKOV – University of Macau | Centre for Cognitive and Brain Sciences)
+Research interest 
+Glymphatic Function & Neuroimaging
+Project 1 : Mapping and Modulating Insomnia-related Brain Networks
+ 
+1.1 Mapping Insomnia Network
+We use 2578 insomnia participants fMRI data to find a strong-validated target ----- right inferior gyrus! 
+ 
+Wang, R., He, Yuwen, Myachykov, A., Leong, C.T., Gao, W., Zhang, C., He, Yue, Yuan, Z., 2026. Neural-molecular signatures of insomnia: Insights from signed differential mapping and gene expression analysis. NeuroImage 332, 121926. https://doi.org/10.1016/j.neuroimage.2026.121926
+1.2 Validated right inferior gyrus
+Right inferior gyrus target shows cross state deactivation, linked to inhibition and attention—hallmark cognitive deficits in bad sleepers. 
+We replicated the reduced right frontal activity in a college student sample using fNIRS ! demonstrating that this is a cross‑modal target.
+ 
+(In Prepartion)
+1.3 Modulating Insomnia Network 
+ 
+We are conducting a TMS experiment targeting the right IFG with an individual navigation approach.
+
+Project 2: Glymphatic Function
+2.1 : 
+Our works found that Patients with complete recovery exhibited the strongest coupling, suggesting improved neurotoxin clearance.
+Leong, C., Luan, J., Wang, R., Xu, M., Yu, H., Zhu, L., Shu, N., Ouyang, G., Xia, H., Ma, G., Yuan, Z., 2026. Neuroimaging and Transcriptomic Insights Into Iron Accumulation and Glymphatic Dysfunction in Olfactory Dysfunction. CNS Neuroscience & Therapeutics 32, e70677. https://doi.org/10.1002/cns.70677
+
+2.2:
+We used four complementary biomarks to evluate insomnia’s glymphatic function.
+ 
+ 
+Under review at JMRI
+
+2.3
+We integrated glymphatic indices from multiple modalities using the Mahalanobis distance method and applied them to classify subthreshold depression.
+  under review at journal of affective disorder
+Guo, Q., Wang, R., Lan, Z., Wei, Z., Sou, U., Zhang, C., Zhang, Y., Fang, X., Zhang, J., Lu, M., Myachykov, A., Yuan, Z., Chen, J., 2025. Integrative Profiling of Glymphatic Dysfunction in Adolescent Subthreshold Depression. https://doi.org/10.64898/2025.12.18.25342437
+
+2.4 
+We investigated the relationship between glymphatic function and a life challenge — active immersion in a second language.
+
+ 
+Wang, R., Guo, Q., Zeng, X., Leong, C., Zhang, C., Zhang, Y., Abutalebi, J., Myachykov, A., 2026. Active Bilingual Immersion Leads to Active Brain Cleansing: Multimodal Evidence for L2 Engagement Optimizing Glymphatic Function. https://doi.org/10.64898/2026.03.18.26348672
+Under review at Neuroimage
+
+Codes & Skills
+I have a personal Chinese-language technical blog on the CSDN platform. My coding skills are primarily in MATLAB and Python, and I am I love drawing figures!
+道不可以打折扣-CSDN博客
+Neuroimaging & Methods: MRI · fNIRS · TMS  
+

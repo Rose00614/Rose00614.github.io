@@ -1,137 +1,283 @@
-/* --- 全局样式 --- */
+/* --- Global Styles --- */
 body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
     line-height: 1.6;
     color: #333;
     background-color: #fdfdfd;
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 20px;
+    margin: 0;
+    padding: 0;
+    font-size: 19px;
+    height: 100vh;
+    overflow: hidden; /* Lock main scroll */
 }
 
-/* --- 链接样式 --- */
-a {
-    color: #0056b3;
-    text-decoration: none;
-    transition: color 0.3s;
-}
-a:hover {
-    color: #007bff;
-    text-decoration: none;
+/* --- Fixed Banner Style --- */
+.banner-container {
+    width: 100%;
+    height: 50vh; /* Covers half the page height */
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    background-image: url('graph/macau_night.jpg');
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    /* Smooth fade from top (opaque) to middle of page (transparent) */
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 100%);
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 100%);
 }
 
-/* --- 头部布局与样式 --- */
-header {
-    margin-bottom: 40px;
-}
-.header-content {
+.content-wrapper {
+    position: fixed;
+    top: 170px; /* Shifted up further as requested */
+    bottom: 40px; /* Kept bottom distance the same */
+    left: 10%;
+    right: 10%;
+    background-color: #fdfdfd;
+    z-index: 10;
+    box-shadow: 0 -15px 50px rgba(0,0,0,0.12);
+    border-radius: 40px;
+    overflow: hidden;
+    border: 1px solid #f0f0f0;
+    
+    /* Use flexbox to stick footer to the bottom of this box */
     display: flex;
+    flex-direction: column;
+}
+
+/* --- Two-Column Layout --- */
+.main-grid {
+    display: grid;
+    grid-template-columns: 42% 58%;
+    flex: 1; /* Take up all available space above the footer */
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Common pane styles */
+.pane {
+    height: 100%;
+    overflow-y: auto;
+    box-sizing: border-box;
+    padding: 60px 40px;
+}
+
+/* --- Custom Scrollbar --- */
+.pane::-webkit-scrollbar {
+    width: 6px;
+}
+.pane::-webkit-scrollbar-track {
+    background: transparent;
+}
+.pane::-webkit-scrollbar-thumb {
+    background: #e0e0e0;
+    border-radius: 10px;
+}
+.pane::-webkit-scrollbar-thumb:hover {
+    background: #d0d0d0;
+}
+
+/* --- Left Sidebar Pane --- */
+.sidebar-pane {
+    border-right: 1px solid #f0f0f0;
+    display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap; /* 在小屏幕上换行 */
+    text-align: center;
+    padding: 60px 30px; /* Adjusted padding for larger photo */
 }
-.header-text {
-    flex: 1;
+
+.profile-photo {
+    width: 280px;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 50% / 40%; /* Explicitly elliptical */
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
 }
-h1 {
-    font-size: 2.5em;
-    margin-top: 0;
-    margin-bottom: 10px;
-    border-bottom: none; /* 移除 h1 的下边框，使其更简洁 */
+
+.interest-item {
+    margin-bottom: 20px;
 }
-.affiliation {
-    font-size: 1.2em; /* 调整了头衔的字体大小 */
-    color: #666;
+
+.interest-desc {
+    padding-left: 20px;
+    display: block;
+    color: #555;
+}
+
+.sidebar-pane h1 {
+    font-size: 2.1em; /* Reduced from 2.5em */
+    margin: 10px 0;
+    color: #1a1a1a;
+}
+
+.sidebar-pane p {
+    font-size: 1.2em; /* Increased size for Neuroscience Researcher */
+    font-weight: 500;
+    color: #555;
     margin: 0;
 }
-.profile-photo {
-    width: 130px; /* 稍微增大照片尺寸 */
-    height: auto; /* 高度自动，保持比例 */
-    margin-left: 30px;
-    border: 1px solid #eee;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.05); /* 添加细微阴影 */
+
+.links-group {
+    display: inline-block;
+    text-align: left;
+    margin-top: 20px;
 }
 
-/* --- 区域标题 --- */
-h2 {
-    font-size: 1.5em;
-    font-weight: 700;
-    border-bottom: 2px solid #eee; /* 统一标题下边框样式 */
-    padding-bottom: 10px;
-    margin-top: 40px;
-}
-
-/* --- 区域间距 --- */
-section {
-    margin-bottom: 40px;
-}
-
-/* --- 导航栏 --- */
-nav ul {
+.sidebar-links {
     list-style: none;
     padding: 0;
-    margin: 0;
-    display: block !important; /* 强制块级显示 */
-}
-nav ul li {
-    display: block;
-    margin-bottom: 10px; /* 链接之间的垂直间距 */
-}
-nav a {
-    font-weight: bold;
-    font-size: 1.3em; /* 合理的导航字体大小 */
-    padding: 8px 15px;
-    border-radius: 5px;
-    transition: background-color 0.3s;
-}
-nav a:hover {
-    background-color: #f0f0f0;
-    color: #0056b3;
 }
 
-/* --- 正文段落 --- */
-p {
-    font-size: 1.1em; /* 合理的正文字体大小 */
-    color: #444;
-}
-
-/* --- 出版物列表样式 (保持不变，用于其他页面) --- */
-.publications-list {
-    list-style: none;
-    padding-left: 0;
-}
-.publications-list li {
+.sidebar-links li {
     margin-bottom: 15px;
-    padding-left: 20px;
-    position: relative;
-}
-.publications-list li::before {
-    content: "▪";
-    position: absolute;
-    left: 0;
-    color: #555;
-}
-.publication-authors {
-    font-style: italic;
-    color: #555;
-}
-.publication-venue {
-    font-weight: bold;
-}
-.publication-links a {
-    margin-right: 15px;
-}
-.highlight {
-    font-weight: bold;
-    color: #0056b3;
 }
 
-/* --- 页脚 --- */
+.sidebar-links a {
+    color: #0056b3;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.05em;
+}
+
+.sidebar-links a:hover {
+    text-decoration: underline;
+}
+
+/* --- Right Content Pane --- */
+.content-pane h2 {
+    font-size: 1.8em;
+    font-weight: 700;
+    border-bottom: 2px solid #f5f5f5;
+    padding-bottom: 12px;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    color: #1a1a1a;
+}
+
+.content-pane h2:first-of-type {
+    margin-top: 0;
+}
+
+/* --- Publication Links --- */
+.pub-links {
+    margin-top: 8px;
+    display: flex;
+    gap: 20px;
+    font-size: 0.9em;
+}
+
+.pub-links a {
+    color: #0056b3;
+    font-weight: 600;
+}
+
+.page-content-wrapper {
+    padding: 0 80px;
+}
+
+.page-content-wrapper h1 {
+    font-size: 2.5em;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.back-link {
+    font-size: 0.9em;
+    margin-top: 30px;
+    display: inline-block;
+    color: #0056b3;
+    font-weight: 600;
+}
+
+/* Project Layout for interests.html */
+.project-section {
+    margin-bottom: 60px;
+}
+
+.project-section h2 {
+    color: #1a1a1a;
+    border-bottom: 2px solid #0056b3;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+.project-item {
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.project-title {
+    font-size: 1.4em;
+    font-weight: 700;
+    color: #333;
+}
+
+.project-description {
+    font-size: 1em;
+    color: #555;
+    line-height: 1.7;
+}
+
+.project-image {
+    max-width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin: 10px 0;
+}
+
+.project-image.size-80 {
+    width: 80%;
+    display: block;
+    margin: 20px auto;
+}
+
+.project-image.size-50 {
+    width: 50%;
+    display: block;
+    margin: 20px auto;
+}
+
+.project-status {
+    font-style: italic;
+    color: #888;
+    font-size: 0.9em;
+}
+
+.project-pub {
+    font-size: 0.95em;
+    color: #444;
+    border-left: 3px solid #e0e0e0;
+    padding-left: 15px;
+}
+
 footer {
     text-align: center;
-    margin-top: 60px;
-    padding-top: 20px;
-    border-top: 1px solid #eee;
-    font-size: 0.9em;
-    color: #777;
+    padding: 15px 0;
+    font-size: 0.8em;
+    color: #bbb;
+    background-color: #fdfdfd;
+    border-top: 1px solid #f5f5f5;
+    z-index: 20;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 1024px) {
+    body { overflow: auto; height: auto; }
+    .banner-container { height: 300px; position: relative; }
+    .content-wrapper { 
+        position: relative; 
+        top: -30px; 
+        left: 5%; 
+        right: 5%; 
+        width: 90%; 
+        height: auto; 
+    }
+    .main-grid { display: block; }
+    .pane { height: auto; overflow: visible; padding: 40px 20px; }
 }

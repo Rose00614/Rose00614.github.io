@@ -1,56 +1,135 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Shuai Wu">
-    <meta name="description" content="Shuai Wu's personal academic homepage, including research interests, academic publications, and projects.">
-
-    <title>Shuai Wu - Academic Homepage</title>
-
+    <meta name="author" content="Ruisi Wang">
+    <meta name="description" content="Ruisi Wang's personal academic homepage - Neuroscience Researcher.">
+    <title>Ruisi Wang - Academic Homepage</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-    <header>
-        <div class="header-content">
-            <div class="header-text">
-                <h1>Shuai Wu</h1>
-                <p class="affiliation">
-                    PhD Student | Spectral Methods <br>
+    <!-- Fixed background banner -->
+    <div class="banner-container"></div>
+
+    <div class="content-wrapper">
+        <div class="main-grid">
+            <!-- Left Sidebar Pane (Independent Scroll) -->
+            <aside class="sidebar-pane pane">
+                <img src="graph/wrs3.jpg" alt="Ruisi Wang" class="profile-photo">
+                <h1>Wang Ruisi</h1>
+                <p>PhD student @ University of Macau</p>
+                
+                <div class="links-group">
+                    <ul class="sidebar-links">
+                        <li><a href="#">Google Scholar</a></li>
+                        <li><a href="mailto:your-email@example.com">Email</a></li>
+                        <li><a href="#">ORCID</a></li>
+                        <li><a href="https://github.com/shuai-wu-math">GitHub</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <!-- Right Content Pane (Independent Scroll) -->
+            <main class="content-pane pane">
+                <section id="bio">
+                    <p class="bio-text">
+                        I am a PhD student at the University of Macau, supervised by <a href="https://ccbs.um.edu.mo/staff/prof-andriy-myachykov/">Prof. Andriy Myachykov</a>. My research focuses on the intersection of Glymphatic Function and Neuroimaging, specifically exploring how neural circuits are modulated in neurological conditions like insomnia. I am passionate about visualizing complex neural data and bridging neuroimaging techniques with molecular insights.
+                    </p>
+                </section>
+
+                <section id="education">
+                    <h2>Education</h2>
+                    <ul>
+                        <li><strong>Ph.D. student in Neuroscience</strong>, University of Macau, 2024 – Present</li>
+                    </ul>
+                </section>
+
+                <section id="research-interests">
+                    <h2>Research Interests</h2>
+                    <ul>
+                        <li class="interest-item">
+                            <strong>Glymphatic Function & Neuroimaging</strong>
+                            <span class="interest-desc">Investigating glymphatic system dynamics and its role in neurodegeneration and cognitive health using multimodal neuroimaging.</span>
+                        </li>
+                        <li class="interest-item">
+                            <strong>Insomnia-related Brain Networks</strong>
+                            <span class="interest-desc">Mapping and modulating insomnia-associated brain networks to understand the neural mechanisms of sleep disturbances.</span>
+                        </li>
+                        <li class="interest-item">
+                            <strong>Neuroimaging & Advanced Data Analysis</strong>
+                            <span class="interest-desc">Developing advanced data analysis frameworks to integrate neuroimaging, transcriptomic, and behavioral data.</span>
+                        </li>
+                    </ul>
+                    <a href="interests.html" class="interest-link-no-arrow">Explore detailed Research Interests</a>
+                </section>
+
+                <section id="publications">
+                    <h2>Research Publications</h2>
                     
-                </p>
-            </div>
-            <!-- <img src="graph/profile.JPG" alt="Shuai Wu's profile photo" class="profile-photo"> --!> 
+                    <ul class="pub-list">
+                        <li>
+                            <strong>Wang, R.</strong>, Guo, Q., Zeng, X., et al. (2026). "Active Bilingual Immersion Leads to Active Brain Cleansing: Multimodal Evidence for L2 Engagement Optimizing Glymphatic Function." (Under Review)
+                            <div class="pub-links">
+                                <a href="https://doi.org/10.64898/2026.03.18.26348672">[Full Paper]</a>
+                                <a href="paper_fig/project2_4.webp">[Concept Map]</a>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Wang, R.</strong>, He, Y., Myachykov, A., et al. (2026). "Neural-molecular signatures of insomnia: Insights from signed differential mapping and gene expression analysis." <em>NeuroImage</em>.
+                            <div class="pub-links">
+                                <a href="https://doi.org/10.1016/j.neuroimage.2026.121926">[Full Paper]</a>
+                                <a href="paper_fig/project1.webp">[Concept Map]</a>
+                            </div>
+                        </li>
+                        <li>
+                            Leong, C., Luan, J., <strong>Wang, R.</strong>, et al. (2026). "Neuroimaging and Transcriptomic Insights Into Iron Accumulation and Glymphatic Dysfunction in Olfactory Dysfunction." <em>CNS Neuroscience & Therapeutics</em>.
+                            <div class="pub-links">
+                                <a href="https://doi.org/10.1002/cns.70677">[Full Paper]</a>
+                                <a href="paper_fig/project2.gif">[Concept Map]</a>
+                            </div>
+                        </li>
+                        <li>
+                            Guo, Q., <strong>Wang, R.</strong>, Lan, Z., et al. (2025). "Integrative Profiling of Glymphatic Dysfunction in Adolescent Subthreshold Depression."
+                            <div class="pub-links">
+                                <a href="https://doi.org/10.64898/2025.12.18.25342437">[Full Paper]</a>
+                                <a href="paper_fig/project2_3.webp">[Concept Map]</a>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <section id="conferences">
+                    <h2>Conference Presentations</h2>
+                    <ul>
+                        <li><strong>Wang, R.</strong>, "Advanced Imaging in Neural Circuits," <em>Society for Neuroscience (SfN) Annual Meeting</em>, 20xx.</li>
+                        <li><strong>Wang, R.</strong>, "Computational Models of Network Plasticity," <em>Organization for Human Brain Mapping (OHBM)</em>, 20xx.</li>
+                    </ul>
+                </section>
+
+                <section id="notes">
+                    <h2>Research Notes & Essays</h2>
+                    <ul>
+                        <li><a href="notes.html">View Research Notes & Laboratory Insights</a></li>
+                    </ul>
+                </section>
+
+                <section id="codes">
+                    <h2>Codes & Software & Skills</h2>
+                    <p>I maintain a technical blog on the CSDN platform: <a href="https://blog.csdn.net/weixin_44686414?type=blog">道不可以打折扣</a></p>
+                    <p><strong>Programming Skills:</strong> MATLAB, Python</p>
+                    <p><strong>Neuroimaging & Methods:</strong> MRI · fNIRS · TMS</p>
+                    <p><em>I love drawing figures!</em></p>
+                </section>
+            </main>
         </div>
-    </header>
-
-    <nav>
-        <ul>
-            <li><a href="interests.html">Research Interests</a></li>
-            <li><a href="paper.html">Publications</a></li>
-            <li><a href="notes.html">Research Notes</a></li>
-            <li><a href="codes.html">Codes</a></li>
-        </ul>
-    </nav>
-
-    <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>
-                I am a PhD student, specializing in spectral methods for computing partial differential equations. I share research codes, study notes, and detailed derivations of numerical methods to contribute to the academic community and foster knowledge exchange.
-            </p>
-        </section>
-    </main>
-
-    <footer>
-        &copy; 2025 Shuai Wu.
-        <br>
-        <a href="你的Google Scholar链接">Google Scholar</a> | 
-        <a href="你的GitHub链接">GitHub</a> |
-        <a href="mailto:ws@mail.bnu.edu.cn">Email</a>
-    </footer>
+        
+        <!-- Global Footer at the very bottom of the content-wrapper -->
+        <footer>
+            <p>&copy; 2025 Ruisi Wang. All rights reserved.</p>
+        </footer>
+    </div>
 
 </body>
 </html>
