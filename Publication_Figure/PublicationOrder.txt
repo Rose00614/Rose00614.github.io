@@ -1,0 +1,18 @@
+Research Publications
+
+1.Wang, R., Guo, Q., Zeng, X., et al. (2026). "Active Bilingual Immersion Leads to Active Brain Cleansing: Multimodal Evidence for L2 Engagement Optimizing Glymphatic Function." (Under Review). First Author — We hope to explain why multilingual experience can delay aging-related mechanisms such as dementia through the glymphatic system. We've already sent it to preprint, fingers crossed.
+[Full Paper] [Concept Map]
+
+2.Wang, R., He, Y., Myachykov, A., et al. (2026). "Neural-molecular signatures of insomnia: Insights from signed differential mapping and gene expression analysis." NeuroImage. First Co-Author — We want to map the insomnia brain abnormal map.
+[Full Paper] [Concept Map]
+ 
+3.Wang,R.,Wang.K. et al. (2026) Altered Neurofluid Dynamics Markers in Middle-Aged and Older Women with Insomnia: A Multimodal Neuroimaging Study (Under Review)  First Co-Author — Where we found glymphatic biomarkers are very senstive in clincal populations!
+ 
+4.Leong, C., Luan, J., Wang, R., et al. (2026). "Neuroimaging and Transcriptomic Insights Into Iron Accumulation and Glymphatic Dysfunction in Olfactory Dysfunction." CNS Neuroscience & Therapeutics. Third Author ·This is where we began to realize that glymphatic function may serve as a compensatory mechanism in healthy populations.
+[Full Paper] [Concept Map]
+
+5.Guo, Q., Wang, R., Lan, Z., et al. (2025). "Integrative Profiling of Glymphatic Dysfunction in Adolescent Subthreshold Depression." (Under Review). First Co-Author · Conceptualization & Data Analysis — We began to develop distance-based metrics to integrate information from multiple glymphatic biomarkers in order to achieve optimal performance.
+[Full Paper] [Concept Map]
+
+6.Guo, Q., Wang, R., Zhao, Z., et al. (2024). "Scale-free dynamics of cerebrospinal fluid regions is associated with Alzheimer's disease-related pathology." (Under Review). co-Author — Where we found that hurst index from CSF signal matters. 
+[Full Paper] [Concept Map]
